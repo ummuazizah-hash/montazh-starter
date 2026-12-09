@@ -1,6 +1,6 @@
 ---
 name: menin-stilim
-description: Пайдаланушының монтаж стилі. Сөйлеп отырған адам (talking head) видеосын Reels/TikTok үшін вертикаль форматта монтаждау (бордо палитра, тор фонды окнолар, сөзбе-сөз субтитр, дыбыс эффектілері). Use whenever the user asks to edit or montage a video ("монтажда", "монтаж жаса", "менің стилімде", "видео жаса", "в моём стиле") or sends a video link.
+description: Бордо окно монтаж стилі. Сөйлеп отырған адам (talking head) видеосын Reels/TikTok үшін вертикаль форматта монтаждау (бордо палитра, тор фонды окнолар, сөзбе-сөз субтитр, дыбыс эффектілері). Use when the user asks for "менің стилімде", "бордо", "окномен", "бордо окно", "в моём стиле", or picks style 1. For "блюр"/"минимал" use blur-minimal instead; if no style is named, ask which style first (see CLAUDE.md).
 ---
 
 # Менің монтаж стилім
@@ -37,7 +37,7 @@ description: Пайдаланушының монтаж стилі. Сөйлеп 
 
 | Файл | font-family | Қолдану |
 |---|---|---|
-| `DelaGothicOne.ttf` | Dela Gothic One | өте жуан дисплей, заголовок, обложка |
+| `DelaGothicOne.ttf` | Dela Gothic One | өте жуан дисплей. Браузерде ашылмай қалуы мүмкін: snapshot-та қаріп ауысып кетсе, Benzin Bold қолдан |
 | `BenzinBold.ttf` | Benzin Bold | кең жуан гротеск, сандар, обложка |
 | `KZBoyarsky.ttf` | KZ Boyarsky | сәндік, ою-өрнекті |
 | `KZScript.ttf` | KZ Script | қолжазба, эмоциялы сөз |
